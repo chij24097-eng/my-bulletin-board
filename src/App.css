@@ -104,3 +104,36 @@ h2 {
 .cancel-button:hover {
   text-decoration: underline;
 }
+
+.thread-link {
+  text-decoration: none;
+  color: #333;
+  display: block;
+}
+
+.thread-link:hover {
+  color: #007bff;
+}
+
+.back-link {
+  text-decoration: none;
+  color: #666;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+}
+
+.post-item {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #eee;
+  white-space: pre-wrap;
+}

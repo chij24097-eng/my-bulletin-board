@@ -39,7 +39,10 @@ export default function ThreadList() {
       <ul className="thread-list">
         {threads.map((thread) => (
           <li key={thread.id} className="thread-item">
-            {thread.title}
+            {/* Linkコンポーネントを使って、各スレッドのIDへのURLを作成 */}
+            <Link to={`/threads/${thread.id}`} className="thread-link">
+              {thread.title}
+            </Link>
           </li>
         ))}
       </ul>
